@@ -22,3 +22,15 @@ Consensus Lens turns the spinner system into a real Intelligent Contract workflo
 Before deployment, run `genvm-lint check contracts/consensus_lens.py`. Run direct tests with `pytest tests/direct -v`. Full web/LLM consensus should be exercised against GenLayer Studio or a testnet.
 
 The contract intentionally stores only the latest source, claim, verdict, score, reasoning and verification count; raw web pages are not persisted on-chain. Web content is fenced as untrusted material in the LLM prompt to reduce prompt-injection risk. Validators independently fetch and analyze the source and require the substantive verdict to match.
+
+
+## Spinner asset review
+
+The submission includes three standalone SVG loaders in `assets/`:
+
+- `neural-consensus.svg` — strengthened node/link geometry for reliable 24px rendering.
+- `intelligent-layers.svg` — layered geometry with dark keylines behind neon strokes.
+- `consensus-pulse.svg` — contrast-safe central core and ring keylines for light backgrounds.
+- `index.html` — visual QA sheet showing all three loaders at 24px, 64px and 128px on light and dark surfaces.
+
+All standalone SVGs embed their animation keyframes and include `prefers-reduced-motion: reduce`. The application spinners use the same geometry and contrast treatment.

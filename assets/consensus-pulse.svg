@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Consensus pulse spinner">
+<defs><linearGradient id="pulseGradient" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#00d9e8"/><stop offset=".55" stop-color="#8b5cf6"/><stop offset="1" stop-color="#ff4fa3"/></linearGradient><style>
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes spinr{to{transform:rotate(-360deg)}}
+@keyframes node{0%,100%{transform:scale(.72);opacity:.55}45%{transform:scale(1.3);opacity:1}}
+@keyframes link{0%,100%{opacity:.2;stroke-dashoffset:16}50%{opacity:.95;stroke-dashoffset:0}}
+@keyframes fold{0%,100%{transform:scale(.88) rotate(0)}50%{transform:scale(1.08) rotate(4deg)}}
+@keyframes pulse{0%,100%{opacity:.7}50%{opacity:1}}
+svg *{transform-box:fill-box;transform-origin:center}
+@media(prefers-reduced-motion:reduce){svg *{animation:none!important}}
+</style></defs>
+<circle cx="60" cy="60" r="38" fill="none" stroke="#111827" stroke-opacity=".16" stroke-width="4"/>
+<circle cx="60" cy="60" r="38" fill="none" stroke="#b8c0d0" stroke-opacity=".35" stroke-width="1.8"/>
+<circle cx="60" cy="60" r="38" pathLength="115" fill="none" stroke="url(#pulseGradient)" stroke-width="7.5" stroke-linecap="round" stroke-dasharray="5 110" style="animation:spin 1.05s cubic-bezier(.65,0,.35,1) infinite"/>
+<circle cx="60" cy="60" r="31" fill="none" stroke="#101426" stroke-opacity=".18" stroke-width="3.8"/>
+<circle cx="60" cy="60" r="31" fill="none" stroke="#8dffcf" stroke-opacity=".9" stroke-width="5.5" stroke-linecap="round" stroke-dasharray="35 90" style="animation:spinr 1.05s cubic-bezier(.65,0,.35,1) infinite"/>
+<circle cx="60" cy="60" r="11" fill="#111827" stroke="#fff" stroke-width="2.4"/>
+<circle cx="60" cy="60" r="5" fill="#fff" style="animation:pulse 1.05s ease-in-out infinite"/>
+</svg>
